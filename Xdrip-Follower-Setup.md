@@ -38,4 +38,5 @@ and then select xdrip+ sync follower<br><br>
 8. Then select Auto Configure again<br><br>
 [[/images/xdrip_followers_setup/Auto Configure_200x396.jpg]]<br><br>
 
-and scan the other mobile bar code, with it<br>
+9. and scan the other mobile bar code, with it<br><br>
+[[/images/xdrip_followers_setup/bar code_200x415.jpg]<br><br>
