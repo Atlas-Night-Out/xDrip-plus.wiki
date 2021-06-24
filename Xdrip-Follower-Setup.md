@@ -7,7 +7,7 @@
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_followers_setup/utube video image_866x330.jpg" title="Xdrip Follower Setup"/>
  </a><br><br>
 ## First, we need to setup the Master mode<br><br>
-in Sync Settings on your main phone
+in Sync Settings on your main phone<br><br>
 1. Go to settings <br>
 
 
