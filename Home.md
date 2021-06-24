@@ -1,8 +1,8 @@
 Welcome to the xDrip-plus wiki!
 
-I have a new web site too that you can visit at [The Diabeticway ](https://cyb-netics.com/)
+I have a new website too that you can visit at [The Diabeticway ](https://cyb-netics.com/)
 
 
 Xdrip connection Problem fix 
+[ connection Problem fix ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)
 
-[GitHub](http://github.com)
