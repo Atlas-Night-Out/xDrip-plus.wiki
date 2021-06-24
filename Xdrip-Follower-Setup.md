@@ -8,5 +8,27 @@ in Sync Settings on your main phone
 Go to settings <br>
 
 
-2. ### Go to settings 
+2. ### Go to settings <br>
 
+then xdrip+ sync settings<br>
+ 
+These are the Settings to select.<br>
+ 
+
+3.	Now display the security key QR code and scan with our Followers handset<br>
+
+Go to show settings QR codes on main mobile<br>
+
+And select xdrip plus security key settings only.<br>
+
+4.	Now configure the follower’s handset using its camera<br>
+
+Go to settings / hardware data source <br>
+
+and then select xdrip+ sync follower<br>
+
+5.	Now select Auto Configure and allow permissions.<br>
+
+6.	Then select Auto Configure again<br>
+
+ and scan the other mobile bar code, with it<br>
