@@ -6,7 +6,9 @@
 <a href="https://youtu.be/iS-jvFBCsOg" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_followers_setup/utube video image_866x330.jpg" title="Xdrip Follower Setup"/>
  </a><br><br>
+ 
 ## First, we need to setup the Master mode<br><br>
+
 in Sync Settings on your main phone<br><br>
 1. Go to settings <br>
 
@@ -17,20 +19,21 @@ in Sync Settings on your main phone<br><br>
 [[/images/xdrip_followers_setup/xdrip+ sync settings_200x400.jpg]]<br><br>
 4. These are the Settings to select.<br><br>
 [[/images/xdrip_followers_setup/sync settings_200x441.jpg]]<br><br>
-5. Now display the security key QR code and scan with our Followers handset<br><br>
 
-6. Now configure the follower’s handset using its camera<br><br>
+## Now display the security key QR code and scan with our Followers handset<br><br>
+
+5. Now configure the follower’s handset using its camera<br><br>
 [[/images/xdrip_followers_setup/show settings QR codes on main mobile_200x395.jpg]]<br><br>
-7.And select xdrip plus security key settings only.<br><br>
+6.And select xdrip plus security key settings only.<br><br>
 [[/images/xdrip_followers_setup/xdrip plus security key settings only_200x398.jpg]]<br><br>
 ##  Now configure the follower’s handset using its camera<br><br>
 
-8. Go to settings / hardware data source <br><br>
+7. Go to settings / hardware data source <br><br>
 [[/images/xdrip_followers_setup/hardware data source_200x396.jpg]]<br><br>
 and then select xdrip+ sync follower<br><br>
 
 ## Now select Auto Configure and allow permissions.<br>
 
-9. Then select Auto Configure again<br>
+8. Then select Auto Configure again<br>
 
  and scan the other mobile bar code, with it<br>
