@@ -9,11 +9,11 @@ Go to settings <br>
 
 
 2. ### Go to settings <br>
-[[/images/xdrip_followers_setup/hanberger setting_200x396.jpg]]<br>
+[[/images/xdrip_followers_setup/hanberger setting_200x396.jpg]]<br><br>
 then xdrip+ sync settings<br>
-[[/images/xdrip_followers_setup/xdrip+ sync settings_200x400.jpg]]<br>
+[[/images/xdrip_followers_setup/xdrip+ sync settings_200x400.jpg]]<br><br>
 These are the Settings to select.<br>
-[[/images/xdrip_followers_setup/sync settings_200x441.jpg]]<br>
+[[/images/xdrip_followers_setup/sync settings_200x441.jpg]]<br><br>
 3.	Now display the security key QR code and scan with our Followers handset<br>
 
 Go to show settings QR codes on main mobile<br>
