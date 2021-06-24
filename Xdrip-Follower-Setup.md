@@ -1,6 +1,6 @@
 # Xdrip Follower Setup
 
-[[/images/20210624_190543_460x377.jpg|xdrip]]
+[[/images/xdrip_followers_setup/20210624_190543_460x377.jpg|xdrip]]
 1. First, we need to setup the Master mode
 in Sync Settings on your main phone
 Go to settings <br>
