@@ -1,8 +1,10 @@
 # Xdrip Follower Setup
 
 [[/images/xdrip_followers_setup/20210624_190543_460x377.jpg|xdrip]]<br>
-If you would like to follow these instructions with video then 
-
+If you would like to follow these instructions with video then <BR>
+<a href="https://www.youtube.com/watch?v=MFsbm45b6YY" target="_blank">
+  <img width="auto" height="auto" border="0" align="center"  src="/img/Nightscout/nightscout version_14.06.jpg" title="Version of Nightscout Video"/>
+</a>
 1. First, we need to setup the Master mode
 in Sync Settings on your main phone
 Go to settings <br>
