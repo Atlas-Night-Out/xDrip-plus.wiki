@@ -39,4 +39,4 @@ and then select xdrip+ sync follower<br><br>
 [[/images/xdrip_followers_setup/Auto Configure_200x396.jpg]]<br><br>
 
 9. and scan the other mobile bar code, with it<br><br>
-[[/images/xdrip_followers_setup/bar code_200x415.jpg]<br><br>
+[[/images/xdrip_followers_setup/bar code_200x415.jpg]]<br><br>
