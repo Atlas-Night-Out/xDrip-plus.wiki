@@ -1,7 +1,7 @@
 # Xdrip Follower Setup
 
 [[/images/xdrip_followers_setup/20210624_190543_460x377.jpg|xdrip]]<br><br>
-If you would like to follow these instructions with video then click image below <br><br>
+## If you would like to follow these instructions with video then click image below <br><br>
 
 <a href="https://youtu.be/iS-jvFBCsOg" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_followers_setup/utube video image_866x330.jpg" title="Xdrip Follower Setup"/>
