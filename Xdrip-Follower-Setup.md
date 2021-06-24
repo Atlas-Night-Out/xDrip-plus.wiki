@@ -6,9 +6,9 @@
 <a href="https://youtu.be/iS-jvFBCsOg" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_followers_setup/utube video image_866x330.jpg" title="Xdrip Follower Setup"/>
  </a><br><br>
-1. First, we need to setup the Master mode
+## First, we need to setup the Master mode<br><br>
 in Sync Settings on your main phone
-Go to settings <br>
+1. Go to settings <br>
 
 
 2. ### Go to settings <br>
@@ -29,8 +29,8 @@ Go to settings <br>
 [[/images/xdrip_followers_setup/hardware data source_200x396.jpg]]<br><br>
 and then select xdrip+ sync follower<br><br>
 
-5.	Now select Auto Configure and allow permissions.<br>
+## Now select Auto Configure and allow permissions.<br>
 
-6.	Then select Auto Configure again<br>
+9. Then select Auto Configure again<br>
 
  and scan the other mobile bar code, with it<br>
