@@ -3,8 +3,8 @@
 [[/images/xdrip_followers_setup/20210624_190543_460x377.jpg|xdrip]]<br>
 If you would like to follow these instructions with video then <BR>
 
-<a href="https://youtu.be/BA6_3ydNMsA" target="_blank">
-  <img width="auto" height="auto" border="0" align="center"  src="/images/xdrip_followers_setup/utube video image_866x330.jpg" title="Version of Nightscout Video"/>
+<a href="https://youtu.be/iS-jvFBCsOg"_blank">
+  <img width="auto" height="auto" border="0" align="center"  src="/images/xdrip_followers_setup/utube video image_866x330.jpg" title="Xdrip Follower Setup"/>
  </a>
 
 1. First, we need to setup the Master mode
