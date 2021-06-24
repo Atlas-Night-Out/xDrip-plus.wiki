@@ -32,8 +32,10 @@ in Sync Settings on your main phone<br><br>
 [[/images/xdrip_followers_setup/hardware data source_200x396.jpg]]<br><br>
 and then select xdrip+ sync follower<br><br>
 [[/images/xdrip_followers_setup/xdrip+ sync follower_200x393.jpg]]<br><br>
-## Now select Auto Configure and allow permissions.<br>
+8. Now select Auto Configure and allow permissions.<br><br>
+[[/images/xdrip_followers_setup/Auto Configure_200x396.jpg]]<br><br>
 
-8. Then select Auto Configure again<br>
+8. Then select Auto Configure again<br><br>
+[[/images/xdrip_followers_setup/Auto Configure_200x396.jpg]]<br><br>
 
- and scan the other mobile bar code, with it<br>
+and scan the other mobile bar code, with it<br>
