@@ -31,7 +31,7 @@ in Sync Settings on your main phone<br><br>
 7. Go to settings / hardware data source <br><br>
 [[/images/xdrip_followers_setup/hardware data source_200x396.jpg]]<br><br>
 and then select xdrip+ sync follower<br><br>
-
+[[/images/xdrip_followers_setup/xdrip+ sync follower_200x393.jpg]]<br><br>
 ## Now select Auto Configure and allow permissions.<br>
 
 8. Then select Auto Configure again<br>
