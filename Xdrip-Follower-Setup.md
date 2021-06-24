@@ -5,3 +5,6 @@
 in Sync Settings on your main phone
 Go to settings <br>
 
+
+2. ## Go to settings 
+
