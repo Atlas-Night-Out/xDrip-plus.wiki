@@ -16,15 +16,15 @@ Go to settings <br>
 [[/images/xdrip_followers_setup/sync settings_200x441.jpg]]<br><br>
 5. Now display the security key QR code and scan with our Followers handset<br><br>
 
-Go to show settings QR codes on main mobile<br>
+6. Now configure the follower’s handset using its camera<br><br>
 [[/images/xdrip_followers_setup/show settings QR codes on main mobile_200x395.jpg]]<br><br>
-And select xdrip plus security key settings only.<br>
+7.And select xdrip plus security key settings only.<br><br>
+[[/images/xdrip_followers_setup/xdrip plus security key settings only_200x398.jpg]]<br><br>
+##  Now configure the follower’s handset using its camera<br><br>
 
-4.	Now configure the follower’s handset using its camera<br>
-
-Go to settings / hardware data source <br>
-
-and then select xdrip+ sync follower<br>
+8. Go to settings / hardware data source <br><br>
+[[/images/xdrip_followers_setup/hardware data source_200x396.jpg]]<br><br>
+and then select xdrip+ sync follower<br><br>
 
 5.	Now select Auto Configure and allow permissions.<br>
 
