@@ -8,10 +8,10 @@
  
 
 <font size="4"> 
-1. Make sure you are up to date on xdrip. You can this by <span style="background-color: #FFFF00">** Following the links below**</span><br><BR><BR>
+1. Make sure you are up to date on xdrip. You can this by <span style="background-color: #FFFF00">** Following the links below**</span><br><br><br>
 
-Download the latest version of Xdrip from Pc from  [an example](https://github.com/NightscoutFoundation/xDrip/releases/ "Here") inline link.
 
+<https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download the latest version of Xdrip from Pc from ">See Here</a> 
 
 
 2. If you are working on a <span style="background-color: #FFFF00">** PC **</span> Download latest version of Xdrip from here <a href= target="_blank" title="xdrip Nightly build PC">Click Here</a> or goto https://github.com/NightscoutFoundation/xDrip/releases 
