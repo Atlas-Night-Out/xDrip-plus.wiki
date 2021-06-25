@@ -35,7 +35,7 @@ This is [an example][id] reference-style link
    9. Once connected to your  Bluetooth you will need to <span style="background-color: #FFFF00">**re-boot again**</span><br>
    10. Hope you find this video helpfull and fixes your issues.
 
-[id]: http://example.com/  "Optional Title Here"
+[id]: https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Connection-Problem-Fix "Optional Title Here"
 
 
 
