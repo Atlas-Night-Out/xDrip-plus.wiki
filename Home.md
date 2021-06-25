@@ -8,8 +8,8 @@ Xdrip connection Problem fix
 On UTube
 [ connection Problem fix on Utube](https://youtu.be/WfKZ2_Hv3nE)<br>
 
-How to set up a follower with xdrip [ connection Problem fix on Utube](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip-Follower-Setup)<br><br>
-How to set up a Follower with Xdrip - Utube
+How to set up a follower with xdrip (Github)[ connection Problem fix on Utube](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip-Follower-Setup)<br><br>
+How to set up a Follower with Xdrip - (Utube)
 [ connection Problem fix on Utube](https://youtu.be/iS-jvFBCsOg)<br>
 
 
