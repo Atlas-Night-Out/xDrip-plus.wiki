@@ -1,10 +1,10 @@
 # Xdrip Follower Setup
 
-[[/images/xdrip_connection_Problem_fit/the groups blood my xdrip_logo_white_cloud-Recovered_860x303.jpg|xdrip connection problem fix logo]]<br><br>
+[[/images/xdrip_connection_Problem_fix/the groups blood my xdrip_logo_white_cloud-Recovered_860x303.jpg|xdrip connection problem fix logo]]<br><br>
 ## If you would like to follow these instructions with video then click image below <br><br>
 
-<a href="https://youtu.be/iS-jvFBCsOg" target="_blank">
-  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_followers_setup/utube video image_866x330.jpg" title="Xdrip Follower Setup"/>
+<a href="https://www.youtube.com/watch?v=WfKZ2_Hv3nE" target="_blank">
+  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/xdrip connection problem fix utube.jpg" title="xdrip connection problem fix (utube)"/>
  </a><br><br>
  
 ## First, we need to setup the Master mode<br><br>
