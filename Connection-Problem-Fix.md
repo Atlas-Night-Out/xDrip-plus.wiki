@@ -54,3 +54,4 @@
 
 ## Hope this helps and you are successfully back connected again  <br><br>
 
+onece xonnected  [[/images/xdrip_connection_Problem_fix/re booting.jpg|rebooting]]
