@@ -1,6 +1,8 @@
 [The Diabeticway ](https://cyb-netics.com/)<br>
 
-[Connection Problem fix ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
+[Connection Problem fix on (Web)](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
+
+[Connection Problem fix on Github](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Connection-Problem-Fix)<br>
 
 [Connection Problem fix on Utube](https://youtu.be/WfKZ2_Hv3nE)<br>
 
