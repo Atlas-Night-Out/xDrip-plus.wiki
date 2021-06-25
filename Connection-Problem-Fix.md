@@ -56,4 +56,5 @@
 
    onece xonnected  [[/images/xdrip_connection_Problem_fix/re booting.jpg|rebooting]]
    
-   Markup :  [Named Link](http://www.google.fr/ "Named link title") and http://www.google.fr/ or <http://example.com/>
+   Markup :  [Named Link](http://www.google.fr/ "Named link title") and http://www.google.fr/ or <http://example.com/><br>
+   Markup : ![picture alt](http://via.placeholder.com/200x150 "Title is optional")
