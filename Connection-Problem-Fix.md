@@ -35,17 +35,17 @@
 3. Then go to your system status in xdrip (Time: 1:08) and forget device and restart the Collector.<br><br>
 1  [[/images/xdrip_connection_Problem_fix/1_hanberger setting2.jpg]]  2 [[/images/xdrip_connection_Problem_fix/2_system statues.jpg]]<br><br>  3 [[/images/xdrip_connection_Problem_fix/3_forget device.jpg]] 4  [[/images/xdrip_connection_Problem_fix/4_restart collector.jpg]]<br><br>
 
-4. Now Re-boot your mobile<br><br>
+4. Now Re-boot your mobile. (Time: 1:32)<br><br>
 
 
-5. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page and wait for it to re-pair to your Bluetooth mobile again. This can take a while be patient but stay on the Classic page for it to do the process of connecting to your device.(Time: 1:32<br><br>
+5. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page and wait for it to re-pair to your Bluetooth mobile again. This can take a while be patient but stay on the Classic page for it to do the process of connecting to your device. (Time: 1:32)<br><br>
 <a href="https://youtu.be/7OwhUBRqH1A" target="_blank">
-  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/Utube_roboot system.jpg" title="reboot & System Status again "/>
+  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/Utube_roboot system.jpg" title="reboot & System Status again video"/>
  </a><br><br>
 
 
 4. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page  <br><br>
-[[/images/xdrip_connection_Problem_fix/bar code_200x415.jpg]]<br><br>
+[[/images/xdrip_connection_Problem_fix/classic staues page.jpg]]<br><br>
 
 
 
