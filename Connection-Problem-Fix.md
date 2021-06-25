@@ -10,15 +10,7 @@
 <font size="4"> 
 1. Make sure you are up to date on xdrip. You can this by <span style="background-color: #FFFF00">** Following the links below**</span><br><br><br>
 
-
-<https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download the latest version of Xdrip from Pc from ">See Here</a> 
-
-
-2. Download the latest version of Xdrip from Pc go to <a href= target="_blank" title="xdrip Nightly build PC">Click Here</a> or goto https://github.com/NightscoutFoundation/xDrip/releases 
- <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank">
-  <img width="auto" height="auto" border="0" align="center"  src="/img/xdrip/xdrip_nightly build logo.jpg" title="xdrip Nightly Build"/></a><br>
-  
-3. Download the latest version of Xdrip from a Pc go to  <a href=" https://github.com/NightscoutFoundation/xDrip/releases " target="_blank" title="Download Xdrip from a PC">Click Here to download</a> or go to https://github.com/NightscoutFoundation/xDrip/releases in your broswer.
+ Download the latest version of Xdrip from a Pc go to  <a href=" https://github.com/NightscoutFoundation/xDrip/releases " target="_blank" title="Download Xdrip from a PC">Click Here to download</a> or go to https://github.com/NightscoutFoundation/xDrip/releases in your broswer.
  <a href="https://jamorham.github.io/#xdrip-plus" target="_blank"title="xdrip Nightly Build Mobile">
   <img width="auto" height="auto" border="0" align="center"  src="/img/xdrip/Nightly Build Mobile link.jpg" title="xdrip Nightly Build Mobile"/></a><br>
   
