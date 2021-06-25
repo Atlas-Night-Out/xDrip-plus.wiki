@@ -7,22 +7,11 @@
  </a><br><br>
  
 
-# Welcome to The Diabetic way
-For full Website content visit [The Diabetic Way](https://www.thediabeticway.co.uk/index.php/en/).
-<br>
-<br>
-
-## <span style="color:#111478">Xdrip connection Problem fix </span> <br> 
-
-<br>
-
-<img width="auto" height="auto" border="0" align="center"  src="/img/xdrip/the groups blood my xdrip_logo_white_cloud.png" title="xdrip logo"/></a>
-
-<iframe width="860" height="615" src="https://www.youtube.com/embed/WfKZ2_Hv3nE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-   
-<br>  
 <font size="4"> 
-1. Make sure you are up to date on xdrip. You can this by <span style="background-color: #FFFF00">** Following the links below**</span><br>
+1. Make sure you are up to date on xdrip. You can this by <span style="background-color: #FFFF00">** Following the links below**</span><br><BR><BR>
+http://github.com - automatic!
+[Download the latest version of Xdrip on Pc go to ](https://github.com/NightscoutFoundation/xDrip/releases )<br>
+[ From a Mobile - Go to chrome on your mobile & Download the latest version of Xdrip on Android Mobile from ](https://jamorham.github.io/#xdrip-plus )
 2. If you are working on a <span style="background-color: #FFFF00">** PC **</span> Download latest version of Xdrip from here <a href= target="_blank" title="xdrip Nightly build PC">Click Here</a> or goto https://github.com/NightscoutFoundation/xDrip/releases 
  <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="/img/xdrip/xdrip_nightly build logo.jpg" title="xdrip Nightly Build"/></a>
