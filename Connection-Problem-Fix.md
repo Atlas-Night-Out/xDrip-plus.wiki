@@ -8,7 +8,7 @@
  
 
 
-1. Make sure you are up to date on xdrip. You can do this by <span style="background-color: #FFFF00">** Following the links below**</span> <br>
+1. Make sure you are up to date on xdrip. You can do this by ** Following the links below ** (Time: 0:43) <br>
    To Download the latest version of Xdrip from a Pc <a href=" https://github.com/NightscoutFoundation/xDrip/releases " target="_blank" title="Download Xdrip from a PC">Click Here</a> or go to https://github.com/NightscoutFoundation/xDrip/releases  <br><br>
     Or if on a Mobile - Go to a web brower on your mobile & Download the latest version of Xdrip and <a href=" https://jamorham.github.io/#xdrip-plus" target="_blank" title="Download Xdrip from a Mobile Phone">Click Here</a> or go to https://jamorham.github.io/#xdrip-plus <br> <br>
  
@@ -27,13 +27,13 @@
 
 
 
-2. First try un-pairing your Bluetooth on mobile if it’s still paired to it.<br><br>
+2. First try un-pairing your Bluetooth on mobile if it’s still paired to it.(Time: 0:43)<br><br>
 <a href="https://www.youtube.com/watch?v=YVy_qxeHpog&t=5s" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/utubs video link image.jpg" title="Unpairing Bluetooth"/>
  </a><br><br>
 
 3. Then go to your system status in xdrip (Time: 1:08) and forget device and restart the Collector.<br><br>
-[[/images/xdrip_connection_Problem_fix/1_hanberger setting2.jpg]]  [[/images/xdrip_connection_Problem_fix/2_system statues.jpg]]<br>[[/images/xdrip_connection_Problem_fix/3_forget device.jpg]]  [[/images//xdrip_connection_Problem_fix/4_restart collector.jpg]]<br><br>
+[[/images/xdrip_connection_Problem_fix/1_hanberger setting2.jpg]]  [[/images/xdrip_connection_Problem_fix/2_system statues.jpg]]<br>[[/images/xdrip_connection_Problem_fix/3_forget device.jpg]]  [[/images/xdrip_connection_Problem_fix/4_restart collector.jpg]]<br><br>
 
 9. and scan the other mobile bar code, with it<br><br>
 [[/images/xdrip_connection_Problem_fix/bar code_200x415.jpg]]<br><br>
