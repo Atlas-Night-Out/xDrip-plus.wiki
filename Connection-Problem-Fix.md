@@ -1,6 +1,6 @@
 # Xdrip Follower Setup
 
-[[/images/xdrip_followers_setup/20210624_190543_460x377.jpg|xdrip]]<br><br>
+[[/images/xdrip_connection_Problem_fit/xdrip connection problem fix utube.jpg|xdrip connection problem fix utube]]<br><br>
 ## If you would like to follow these instructions with video then click image below <br><br>
 
 <a href="https://youtu.be/iS-jvFBCsOg" target="_blank">
