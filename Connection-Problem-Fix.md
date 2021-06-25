@@ -49,3 +49,5 @@
 
  This can take a while be patient but stay on the Classic page for it to do the process of connecting to your device.  <br><br>
 
+7. Once connected to your  Bluetooth you will need to re-boot again.  <br><br>
+[[/images/xdrip_connection_Problem_fix/re booting.jpg]]<br><br>
