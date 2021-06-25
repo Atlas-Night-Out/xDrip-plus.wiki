@@ -51,3 +51,6 @@
 
 7. Once connected to your  Bluetooth you will need to re-boot again.  <br><br>
 [[/images/xdrip_connection_Problem_fix/re booting.jpg]]<br><br>
+
+## Hope this helps and you are successfully back connected again  <br><br>
+
