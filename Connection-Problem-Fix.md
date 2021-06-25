@@ -54,4 +54,6 @@
 
 ## Hope this helps and you are successfully back connected again  <br><br>
 
-onece xonnected  [[/images/xdrip_connection_Problem_fix/re booting.jpg|rebooting]]
+   onece xonnected  [[/images/xdrip_connection_Problem_fix/re booting.jpg|rebooting]]
+   
+   Markup :  [Named Link](http://www.google.fr/ "Named link title") and http://www.google.fr/ or <http://example.com/>
