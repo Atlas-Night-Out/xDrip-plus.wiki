@@ -1,6 +1,13 @@
 Welcome to the xDrip-plus wiki!
 
-I have a new website too that you can visit at [The Diabeticway ](https://cyb-netics.com/)
+
+This is not an alternative to xDrip+. I support xDrip+ (xDrip) and these videos and documents are here to help!
+
+I'm in no way a competent medical professional (endocrinologist) to control your diabetes at all. Neither xDrip nor this page provides that. There is no medical advice here. And that I only have been a Diabetic for over 50 years of knowledge
+
+The instructions and guides here are based on my experience as a user, and someone who helps other users, of Dexcom G5 and G6 with xDrip. They are provided to help you use xDrip and others like Nightscout and Android APS
+
+I also have a new website too that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more things in the future.
 
 
 Xdrip connection Problem fix 
