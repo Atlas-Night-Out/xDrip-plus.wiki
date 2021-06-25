@@ -35,6 +35,17 @@
 3. Then go to your system status in xdrip (Time: 1:08) and forget device and restart the Collector.<br><br>
 1  [[/images/xdrip_connection_Problem_fix/1_hanberger setting2.jpg]]  2 [[/images/xdrip_connection_Problem_fix/2_system statues.jpg]]<br><br>  3 [[/images/xdrip_connection_Problem_fix/3_forget device.jpg]] 4  [[/images/xdrip_connection_Problem_fix/4_restart collector.jpg]]<br><br>
 
-9. and scan the other mobile bar code, with it<br><br>
+4. Now Re-boot your mobile<br><br>
+
+
+5. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page and wait for it to re-pair to your Bluetooth mobile again. This can take a while be patient but stay on the Classic page for it to do the process of connecting to your device.<br><br>
+<a href="https://www.youtube.com/watch?v=qBDaGOD1bi8" target="_blank">
+  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/Utube_roboot system.jpg" title="reboot & System Status again "/>
+ </a><br><br>
+
+
+4. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page  <br><br>
 [[/images/xdrip_connection_Problem_fix/bar code_200x415.jpg]]<br><br>
-### If you need to set up multiple xdrip Followers then see my other setup on how to do this. I will add a link when I have done it! 
+
+
+
