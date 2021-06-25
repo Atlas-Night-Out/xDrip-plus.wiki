@@ -44,8 +44,8 @@
  </a><br><br>
 
 
-4. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page  <br><br>
+6. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page  <br><br>
 [[/images/xdrip_connection_Problem_fix/classic staues page.jpg]]<br><br>
 
-
+ This can take a while be patient but stay on the Classic page for it to do the process of connecting to your device.  <br><br>
 
