@@ -54,6 +54,13 @@
 
 ## Hope this helps and you are successfully back connected again  <br><br>
 
+
+
+<!--  
+
+Image link with description
  Log into <a href="https://id.heroku.com/login" target="_blank" title="Nightscout Release Versions">Heroku</a>  
 <a href="https://id.heroku.com/login" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/re booting.jpg" title="Log into Heroku"/>
+  
+  -->
