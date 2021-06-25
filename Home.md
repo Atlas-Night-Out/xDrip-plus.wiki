@@ -10,9 +10,10 @@ The instructions and guides here are based on my experience as a user, and someo
 
 I also run a new website that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more helpful tips and videos in the future.
 
-
 Xdrip connection Problem fix 
-[ connection Problem fix ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
+[ connection Problem fix (Github) ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
+Xdrip connection Problem fix 
+[ connection Problem fix (web) ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
 On UTube
 [ connection Problem fix on Utube](https://youtu.be/WfKZ2_Hv3nE)<br>
 
