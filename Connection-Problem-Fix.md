@@ -29,11 +29,11 @@
 
 2. First try un-pairing your Bluetooth on mobile if it’s still paired to it.(Time: 0:43)<br><br>
 <a href="https://www.youtube.com/watch?v=YVy_qxeHpog&t=5s" target="_blank">
-  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/utubs video link image.jpg" title="Unpairing Bluetooth"/>
+  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/utubs video link image.jpg" title="Unpairing Bluetooth Video"/>
  </a><br><br>
 
 3. Then go to your system status in xdrip (Time: 1:08) and forget device and restart the Collector.<br><br>
-[[/images/xdrip_connection_Problem_fix/1_hanberger setting2.jpg]]  [[/images/xdrip_connection_Problem_fix/2_system statues.jpg]]<br>[[/images/xdrip_connection_Problem_fix/3_forget device.jpg]]  [[/images/xdrip_connection_Problem_fix/4_restart collector.jpg]]<br><br>
+1 [[/images/xdrip_connection_Problem_fix/1_hanberger setting2.jpg]] 2 [[/images/xdrip_connection_Problem_fix/2_system statues.jpg]]<br> 3[[/images/xdrip_connection_Problem_fix/3_forget device.jpg]] 4 [[/images/xdrip_connection_Problem_fix/4_restart collector.jpg]]<br><br>
 
 9. and scan the other mobile bar code, with it<br><br>
 [[/images/xdrip_connection_Problem_fix/bar code_200x415.jpg]]<br><br>
