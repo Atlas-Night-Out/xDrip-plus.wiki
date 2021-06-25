@@ -1,11 +1,9 @@
 [The Diabeticway ](https://cyb-netics.com/)
 
+[Connection Problem fix ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
 
+[Connection Problem fix on Utube](https://youtu.be/WfKZ2_Hv3nE)<br>
 
-[ connection Problem fix ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
+[How to set up a follower (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip-Follower-Setup)<br><br>
 
-[ connection Problem fix on Utube](https://youtu.be/WfKZ2_Hv3nE)<br>
-
-[ How to set up a follower (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip-Follower-Setup)<br><br>
-
-[ How to set up a follower (Utube)](https://youtu.be/iS-jvFBCsOg)<br>
+[How to set up a follower (Utube)](https://youtu.be/iS-jvFBCsOg)<br>
