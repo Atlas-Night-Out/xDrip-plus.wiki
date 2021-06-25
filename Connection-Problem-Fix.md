@@ -9,9 +9,9 @@
 
 <font size="4"> 
 1. Make sure you are up to date on xdrip. You can do this by <span style="background-color: #FFFF00">** Following the links below**</span><br>
-   To Download the latest version of Xdrip from a Pc <a href=" https://github.com/NightscoutFoundation/xDrip/releases " target="_blank" title="Download Xdrip from a PC">Click Here</a> or go to https://github.com/NightscoutFoundation/xDrip/releases <br>
+   To Download the latest version of Xdrip from a Pc <a href=" https://github.com/NightscoutFoundation/xDrip/releases " target="_blank" title="Download Xdrip from a PC">Click Here</a> or go to https://github.com/NightscoutFoundation/xDrip/releases  <br><br>
     
-  From a Mobile - Go to chrome on your mobile & Download the latest version of Xdrip on Android Mobile<a href=" https://jamorham.github.io/#xdrip-plus
+  Or from a Mobile - Go to chrome on your mobile & Download the latest version of Xdrip on Android Mobile<a href=" https://jamorham.github.io/#xdrip-plus
 " target="_blank" title="Download Xdrip from a Mobile Phone">Click Here</a> 
  
   
