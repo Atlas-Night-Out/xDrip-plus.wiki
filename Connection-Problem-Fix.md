@@ -38,8 +38,8 @@
 4. Now Re-boot your mobile<br><br>
 
 
-5. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page and wait for it to re-pair to your Bluetooth mobile again. This can take a while be patient but stay on the Classic page for it to do the process of connecting to your device.<br><br>
-<a href="https://www.youtube.com/watch?v=qBDaGOD1bi8" target="_blank">
+5. After re-booting, go back now to your System Status page and swipe left to your Classic Status Page and wait for it to re-pair to your Bluetooth mobile again. This can take a while be patient but stay on the Classic page for it to do the process of connecting to your device.(Time: 1:32<br><br>
+<a href="https://youtu.be/7OwhUBRqH1A" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/Utube_roboot system.jpg" title="reboot & System Status again "/>
  </a><br><br>
 
