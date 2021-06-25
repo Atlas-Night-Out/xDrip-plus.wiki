@@ -1,5 +1,5 @@
-Welcome to the xDrip-plus wiki!
-
+Welcome to the xDrip-plus wiki!<br>
+[[/images/Home_page/Home_Github_xdrip20210625_300x256.jpg|xdrip]]<br><br>
 
 This is not an alternative to xDrip+. I support xDrip+ (xDrip) and these videos and documents are here to help!
 
