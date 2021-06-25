@@ -1,4 +1,4 @@
-Welcome to the xDrip-plus wiki!<br><br>
+###Welcome to the Cyb-Netic xDrip-plus wiki!<br><br>
 
 [[/images/Home_page/Home_Github_xdrip20210625_300x256.jpg|xdrip]]<br><br>
 
@@ -8,7 +8,7 @@ I'm in no way a competent medical professional (endocrinologist) to control your
 
 The instructions and guides here are based on my experience as a user, and someone who helps other users, of Dexcom G5 and G6 with xDrip. They are provided to help you use xDrip and others like Nightscout and Android APS
 
-I also have a new website too that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more things in the future.
+I also run a new website that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more helpful tips and videos in the future.
 
 
 Xdrip connection Problem fix 
