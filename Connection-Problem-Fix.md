@@ -10,11 +10,7 @@
 <font size="4"> 
 1. Make sure you are up to date on xdrip. You can this by <span style="background-color: #FFFF00">** Following the links below**</span><br><BR><BR>
 
-[arbitrary case-insensitive reference text]: https://www.mozilla.org
-[1]: http://slashdot.org
-[link text itself]: http://www.reddit.com
-
-This is [an example][10] reference-style link
+Download the latest version of Xdrip from Pc from  [an example](https://github.com/NightscoutFoundation/xDrip/releases/ "Here") inline link.
 
 
 
@@ -34,8 +30,6 @@ This is [an example][10] reference-style link
    This can <span style="background-color: #FFFF00">** take a while be patient,**</span> but stay on the Classic page for it to do the process of connecting to your device.<br>
    9. Once connected to your  Bluetooth you will need to <span style="background-color: #FFFF00">**re-boot again**</span><br>
    10. Hope you find this video helpfull and fixes your issues.
-
-[10]: https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Connection-Problem-Fix "reference-style link"
 
 
 
