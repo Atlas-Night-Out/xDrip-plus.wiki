@@ -33,7 +33,7 @@
  </a><br><br>
 
 3. Then go to your system status in xdrip (Time: 1:08) and forget device and restart the Collector.<br><br>
-1 [[/images/xdrip_connection_Problem_fix/1_hanberger setting2.jpg]] 2 [[/images/xdrip_connection_Problem_fix/2_system statues.jpg]]<br> 3[[/images/xdrip_connection_Problem_fix/3_forget device.jpg]] 4 [[/images/xdrip_connection_Problem_fix/4_restart collector.jpg]]<br><br>
+1  [[/images/xdrip_connection_Problem_fix/1_hanberger setting2.jpg]]  2 [[/images/xdrip_connection_Problem_fix/2_system statues.jpg]]<br><br>  3 [[/images/xdrip_connection_Problem_fix/3_forget device.jpg]] 4  [[/images/xdrip_connection_Problem_fix/4_restart collector.jpg]]<br><br>
 
 9. and scan the other mobile bar code, with it<br><br>
 [[/images/xdrip_connection_Problem_fix/bar code_200x415.jpg]]<br><br>
