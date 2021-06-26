@@ -1,6 +1,6 @@
 
 [[/images/xdrip_connection_Problem_fix/the groups blood my xdrip_logo_white_cloud-Recovered_860x303.jpg|xdrip connection problem fix logo]]<br><br>
-## If you would like to follow these instructions with full video then click image below other wise continue step by step <br><br>
+## If you would like to follow these instructions with full video then click image below other wise continue step by step below <br><br>
 
 <a href="https://www.youtube.com/watch?v=WfKZ2_Hv3nE" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/xdrip connection problem fix utube.jpg" title="xdrip connection problem fix (utube)"/>
@@ -61,6 +61,6 @@
 Image link with description
  Log into <a href="https://id.heroku.com/login" target="_blank" title="Nightscout Release Versions">Heroku</a>  
 <a href="https://id.heroku.com/login" target="_blank">
-  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/re booting.jpg" title="Log into Heroku"/>
+  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/re booting.jpg" title="reboot"/>
   
   -->
