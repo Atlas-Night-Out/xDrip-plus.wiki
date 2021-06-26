@@ -63,4 +63,11 @@ Image link with description
 <a href="https://id.heroku.com/login" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/re booting.jpg" title="reboot"/>
   
+  
+  
+  
+  files images located at
+ C:\Users\lanca\StudioProjects\xDrip-plus.wiki\images
+  
+  
   -->
