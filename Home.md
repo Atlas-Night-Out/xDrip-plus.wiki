@@ -4,7 +4,7 @@
 
 This is not an alternative to xDrip+. I support xDrip+ (xDrip) and these videos and documents are here to help!
 
-I'm in no way a competent medical professional (endocrinologist) to control your diabetes at all. Neither xDrip nor this page provides that. There is no medical advice here. And that I only have been a Diabetic for over 50 years of knowledge
+I'm in no way a competent medical professional (endocrinologist) to control your diabetes at all. Neither xDrip nor this page provides that. There is no medical advice here. And that I only have been a Diabetic for over 50 years 
 
 The instructions and guides here are based on my experience as a user, and someone who helps other users, of Dexcom G5 and G6 with xDrip. They are provided to help you use xDrip and others like Nightscout and Android APS
 
