@@ -1,0 +1,1 @@
+testing TicWatch Pro 3 side load - xdrip
