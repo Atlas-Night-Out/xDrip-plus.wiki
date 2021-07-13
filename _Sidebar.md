@@ -9,3 +9,6 @@
 [How to set up a follower (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip-Follower-Setup)<br><br>
 
 [How to set up a follower (Utube)](https://youtu.be/iS-jvFBCsOg)<br>
+
+[TicWatch-Pro-3-side-load (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br>
+
