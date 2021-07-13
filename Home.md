@@ -21,7 +21,7 @@ How to set up a follower with xdrip (Github)[ How to set up a follower (Github)]
 How to set up a Follower with Xdrip - (Utube)
 [ How to set up a follower (Utube)](https://youtu.be/iS-jvFBCsOg)<br>
 
-[TicWatch-Pro-3-side-load (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br>
+How to install xdrip onto a Tickwatch Pro 3 as of 10 March 2021[TicWatch-Pro-3-side-load (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br>
 
 
 
