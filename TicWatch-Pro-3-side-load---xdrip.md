@@ -6,7 +6,7 @@ testing TicWatch Pro 3 side load - xdrip
 <a href="https://www.youtube.com/watch?v=WfKZ2_Hv3nE" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/xdrip connection problem fix utube.jpg" title="xdrip connection problem fix (utube)"/>
  </a><br><br>
- <font size="4">
+ <font size="5">
  
 
 
