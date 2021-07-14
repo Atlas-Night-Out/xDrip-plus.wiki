@@ -15,11 +15,14 @@ testing TicWatch Pro 3 side load - xdrip
  2.	Now we need to enable ADB debugging mode and debug over wifi on your watch <br>
  3.	We do this by going to settings / Developer options and enabling them both.<br><br>
  [[/images/TicWatch Pro 3 side load - xdrip/1_icon_319x368.png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/developers options_319x368 - Copy.png]]<br><br>  3 [[/images/TicWatch Pro 3 side load - xdrip/ADB Debugging.png]] 4  [[/images/TicWatch Pro 3 side load - xdrip/debug over wifi_319x368.png]]<br><br>
- 4. Now  install wear installer on your mobile phone,as well as on your watch, you do this on your watch by going to the Play Store and do a search for wear installer and install it.<br>
+ 4. Now  install wear installer on your mobile phone,as well as on your watch, you do this on your watch by going to the Play Store and do a search for wear installer and install it on your Mobiles Wear installer.<br>
  [[/images/TicWatch Pro 3 side load - xdrip/1_top right button_319x368.png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_play store_319x368.png]]<br><br>  3 [[/images/TicWatch Pro 3 side load - xdrip/3_wear installer_319x630.png]]<br><br> 
  
  
- 5.	Now add your ip address of your watch into the settings
+ 5.	Now add your ip address of your watch into the settings<br>
+ 6.To find your ip address on your watch scroll down on watch face to setting icon/ connectivity/ wifi tap on your connected network which will show you your ip address<br><br>
+ [[/images/TicWatch Pro 3 side load - xdrip/1_icon_319x368.png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/developers options_319x368 - Copy.png]]<br><br>  3 [[/images/TicWatch Pro 3 side load - xdrip/ADB Debugging.png]] 4  [[/images/TicWatch Pro 3 side load - xdrip/debug over wifi_319x368.png]]<br><br>
+ 
 
 
 
