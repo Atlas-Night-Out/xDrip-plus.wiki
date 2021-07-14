@@ -20,8 +20,8 @@ testing TicWatch Pro 3 side load - xdrip
  
  
  5.	Now add your ip address of your watch into the settings<br>
- 6.To find your ip address on your watch scroll down on watch face to setting icon/ connectivity/ wifi tap on your connected network which will show you your ip address<br><br>
- [[/images/TicWatch Pro 3 side load - xdrip/1_top right button_319x368 (2).png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_icon_319x368.png]]<br><br>  3 [[/images/TicWatch Pro 3 side load - xdrip/3_connectivity_319x368.png]] 4  [[/images/TicWatch Pro 3 side load - xdrip/4_wifi_319x368.png]] 5  [[/images/TicWatch Pro 3 side load - xdrip/5_your wifi connection_319_368.png]] 6  [[/images/TicWatch Pro 3 side load - xdrip/6_ip_address_319x368.png]]<br><br>
+ 6.To find your ip address on your watch scroll down on watch face to setting icon/ connectivity/ wifi and tap on your connected wifi network which will then show you your ip address<br><br>
+ [[/images/TicWatch Pro 3 side load - xdrip/1_top right button_319x368 (2).png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_icon_319x368.png]]<br><br>  3 [[/images/TicWatch Pro 3 side load - xdrip/3_connectivity_319x368.png]] 4  [[/images/TicWatch Pro 3 side load - xdrip/4_wifi_319x368.png]]  5  [[/images/TicWatch Pro 3 side load - xdrip/5_your wifi connection_319_368.png]] 6  [[/images/TicWatch Pro 3 side load - xdrip/6_ip_address_319x368.png]]<br><br>
  
 
 
