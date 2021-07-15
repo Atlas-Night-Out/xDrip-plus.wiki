@@ -21,15 +21,17 @@ testing TicWatch Pro 3 side load - xdrip
  4. To find your ip address on your watch scroll down on watch face to setting icon/ connectivity/ wifi and tap on your connected wifi network which will then show you your ip address<br><br>
  1 [[/images/TicWatch Pro 3 side load - xdrip/1_top right button_319x368 (2).png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_icon_319x368.png]]<br><br>  3 [[/images/TicWatch Pro 3 side load - xdrip/3_connectivity_319x368.png]] 4  [[/images/TicWatch Pro 3 side load - xdrip/4_wifi_319x368.png]]  <br>5  [[/images/TicWatch Pro 3 side load - xdrip/5_your wifi connection_319_368.png]] 6  [[/images/TicWatch Pro 3 side load - xdrip/6_ip_address_319x368.png]]<br><br>
  5.	Now go to Play Store and install Wear installer onto your mobile and add your ip address into it that you got from your watch<br>
- scroll down your Apps list to find your xdrip you have already installed onto your watch. And select it to install. Ok the connection on your watch for the install process to begin. Xdrip is now installed onto your watch.<br>
+ scroll down your Apps list to find your xdrip you have already installed onto your watch. And select it to install. Ok the connection on your watch for the install process to begin. Xdrip is now installed onto your watch. <br><br>
  1 [[/images/TicWatch Pro 3 side load - xdrip/1_Google play_wear installer_319x650.png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_wear installer_319x630.png]]<br><br>
  6. Don't forget now to turn off ADB debugging on the watch. <br>
  1 [[/images/TicWatch Pro 3 side load - xdrip/Turn_off_ADB_debugging_20210715_319x368.jpg]] <br>
- 7. Now go to xDrip Prefs on the Watch, scroll down till you see Force Update - tap it. It should check ADB, and ask for authorization, select Always Allow. 
+ 7. Now go to xDrip Prefs on the Watch, press button twice and go to xdrip Pref then scroll down till you see Force Update - and tap it. <br> <br>
+ 1 [[/images/TicWatch Pro 3 side load - xdrip/1_top right button_319x368 (2).png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_wear installer_319x630.png]]<br><br>
+ It should check ADB, and ask for authorization, select Always Allow. 
     This time it should say ADB looks good and then will auto install xdrip latest version and restart.<br>
     This should download and then xDrip will install itself.
     If you do not have xdrip already install miss this part! <br> <br>
-1 [[/images/TicWatch Pro 3 side load - xdrip/1_Google play_wear installer_319x650.png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_wear installer_319x630.png]]<br><br>
+
  
 
 
