@@ -26,9 +26,9 @@ testing TicWatch Pro 3 side load - xdrip
  6. Don't forget now to turn off ADB debugging on the watch. <br>
  1 [[/images/TicWatch Pro 3 side load - xdrip/Turn_off_ADB_debugging_20210715_319x368.jpg]] <br>
  7. Now go to xDrip Prefs on the Watch, scroll down till you see Force Update - tap it. It should check ADB, and ask for authorization, select Always Allow. 
-    This time it should say ADB looks good and then will auto install xdrip latest version and restart.
+    This time it should say ADB looks good and then will auto install xdrip latest version and restart.<br>
     This should download and then xDrip will install itself.
-    If you do not have xdrip already install miss this part! <br>
+    If you do not have xdrip already install miss this part! <br> <br>
 1 [[/images/TicWatch Pro 3 side load - xdrip/1_Google play_wear installer_319x650.png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_wear installer_319x630.png]]<br><br>
  
 
