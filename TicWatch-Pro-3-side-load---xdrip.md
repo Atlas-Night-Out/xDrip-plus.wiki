@@ -31,7 +31,7 @@ testing TicWatch Pro 3 side load - xdrip
     This time it should say ADB looks good and then will auto install xdrip latest version and restart.<br>
     This should download and then xDrip will install itself.
     If you do not have xdrip already install miss this part! <br> <br>
-
+8.  You should now have an updated xdrip
  
 
 
