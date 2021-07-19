@@ -21,8 +21,8 @@ I also run a new website that you can visit at [The Diabeticway ](https://cyb-ne
 
 [ connection Problem fix on Utube](https://youtu.be/WfKZ2_Hv3nE)<br>
 
-How to set up a follower with xdrip (Github)[ How to set up a follower (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip-Follower-Setup)<br><br>
-How to set up a Follower with Xdrip - (Utube)
+[ How to set up a follower (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip-Follower-Setup)<br><br>
+
 [ How to set up a follower (Utube)](https://youtu.be/iS-jvFBCsOg)<br>
 
 How to install xdrip onto a Tickwatch Pro 3 as of 10 March 2021[TicWatch-Pro-3-side-load (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br>
