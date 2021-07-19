@@ -16,9 +16,9 @@ I also run a new website that you can visit at [The Diabeticway ](https://cyb-ne
 
 
 [ connection Problem fix (Github) ](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Connection-Problem-Fix)<br>
-Xdrip connection Problem fix 
+
 [ connection Problem fix (web) ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
-On UTube
+
 [ connection Problem fix on Utube](https://youtu.be/WfKZ2_Hv3nE)<br>
 
 How to set up a follower with xdrip (Github)[ How to set up a follower (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip-Follower-Setup)<br><br>
