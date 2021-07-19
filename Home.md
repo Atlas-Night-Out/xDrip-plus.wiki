@@ -14,7 +14,7 @@ I also run a new website that you can visit at [The Diabeticway ](https://cyb-ne
 Download Xdrip
 [ Download (Xdrip) ](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Download-xDrip)<br>
 
-Xdrip connection Problem fix 
+
 [ connection Problem fix (Github) ](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Connection-Problem-Fix)<br>
 Xdrip connection Problem fix 
 [ connection Problem fix (web) ](https://cyb-netics.com/user-guide/Xdrip%20connection%20Problem%20fix/)<br>
