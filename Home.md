@@ -10,6 +10,10 @@ The instructions and guides here are based on my experience as a user, and someo
 
 I also run a new website that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more helpful tips and videos in the future.
 
+
+Download Xdrip
+[ Download (Xdrip) ](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Download-xDrip)<br>
+
 Xdrip connection Problem fix 
 [ connection Problem fix (Github) ](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Connection-Problem-Fix)<br>
 Xdrip connection Problem fix 
