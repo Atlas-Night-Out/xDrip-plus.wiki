@@ -1,4 +1,4 @@
-testing TicWatch Pro 3 side load - xdrip
+TicWatch Pro 3 side load - xdrip
 
 [[/images/TicWatch Pro 3 side load - xdrip/sideload xdrip logod_860x303.jpg|TicWatch Pro 3 side load - xdrip logo]]<br><br>
 ## If you would like to follow these instructions with full video then click image below other wise continue step by step below <br><br>
