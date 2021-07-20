@@ -7,19 +7,23 @@ How to Restart a Dexcom G5 & G6 Transmitter
  </a><br><br>
  How To reset Transmitter 
 
-The method is the same for G5 as it is for the G6 with transmitter types (80-81) not for 8G typre 
+The method is the same for G5 as it is for the G6 with transmitter types (80-81) not for 8G typre on onwards
 
-0. Stop sensor 
+0. 
  
-1. To Hard reset transmitter after pressing the top syringe icon and then the mic! 
+1.  Stop sensor 
 
-2. Speak into the mic and say
-3.  (Enable Engineering mode) and then say after pressing the mic again
-4. ( Hard Reset Transmitter)
-5. Did it with Bluetooth connected to the transmitter and with a stopped Sensor!
+2.  Did it with a Bluetooth connection to the transmitter and make sure to stop Sensor!
 
-6. You might get you have failed message in system status after this so I then did a restart collector and left it for another 15 to 20 mins!  
-7. Restart your sensor when you have Hard Reset the Transmitter. you can see this in System Status and scrolling to the left
+3. To Hard reset transmitter after pressing the top syringe icon and then the mic! Speak into the mic and say (Enable Engineering mode) and then say after pressing the mic again (Enable Engineering mode) and then say after pressing the mic again ( Hard Reset Transmitter)
+
+
+4. You might get you have failed message in system status after this so I then did a restart collector and left it for another 15 to 20 mins!  
+
+5. Restart your sensor when you have Hard Reset the Transmitter. you can see this in System Status and scrolling to the left
 
 I managed to get 9 months out of one transmitter without changing the battery!
+
+Be careful if you do deside to do what I did here as you might get false readings in doing so. I take no responsibility or liability in you doing so you do it at your own risk!
+I personally had no issues only a slight delay on fast lows and fast highs apart from that all was ok for me! I'm also not a doctor nor a specialist or Endo 
  
