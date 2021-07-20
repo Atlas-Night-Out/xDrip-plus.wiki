@@ -3,7 +3,7 @@
 ## If you would like to follow these instructions with video then click image below <br><br>
 
 <a href="https://youtu.be/vDsbIqIaJG8" target="_blank">
-  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_followers_setup/Xdrip Follower Setup (Time 0_00_25;04).jpg" title="Xdrip Follower Setup utube video"/>
+  <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_followers_setup/utube video image_866x330.jpg" title="Xdrip Follower Setup utube video"/>
  </a><br><br>
  
 ## First, we need to setup the Master mode<br><br>
