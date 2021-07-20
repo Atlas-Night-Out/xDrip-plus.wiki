@@ -1,7 +1,6 @@
 How to Restart a Dexcom G5 & G6 Transmitter
 
-[[/images/TicWatch Pro 3 side load - xdrip/sideload xdrip logod_860x303.jpg|TicWatch Pro 3 side load - xdrip logo]]<br><br>
-## If you would like to follow these instructions with full video then click image below other wise continue step by step below <br><br>
+
 
 <a href="https://www.youtube.com/watch?v=Esb21F_AWns" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/How to Restart a Dexcom  G6 Transmitter/How to Restart a Dexcom G5 & G6 Transmitter_utube.jpg" title=" How to Restart a Dexcom G5 & G6 Transmitter (utube)"/>
