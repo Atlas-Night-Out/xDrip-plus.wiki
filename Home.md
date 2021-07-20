@@ -25,7 +25,7 @@ I also run a new website that you can visit at [The Diabeticway ](https://cyb-ne
 
 [ How to set up a follower (Utube)](https://youtu.be/iS-jvFBCsOg)<br>
 
-How to install xdrip onto a Tickwatch Pro 3 as of 10 March 2021[TicWatch-Pro-3-side-load (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br>
+[TicWatch Pro 3 side load install - xdrip (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br>
 
 
 
