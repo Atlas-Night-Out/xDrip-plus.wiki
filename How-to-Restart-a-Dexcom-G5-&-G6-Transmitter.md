@@ -23,6 +23,6 @@ The method is the same for G5 as it is for the G6 with transmitter types (80-81)
 
 I managed to get 9 months out of one transmitter without changing the battery!
 
-## Be careful if you do decide to do what I did here as you might get false readings in doing so. I take no responsibility or liability in you doing so you do it at your own risk!
-## I personally had no issues only a slight delay on fast lows and fast highs apart from that all was ok for me! I'm also not a doctor nor a specialist or Endo Always do a Blood check if you are not sure before you bolus if on a pump Id would have second thought on doing this at all!
+### ## Be careful if you do decide to do what I did here as you might get false readings in doing so. I take no responsibility or liability in you doing so you do it at your own risk!
+### ## I personally had no issues only a slight delay on fast lows and fast highs apart from that all was ok for me! I'm also not a doctor nor a specialist or Endo Always do a Blood check if you are not sure before you bolus if on a pump Id would have second thought on doing this at all!
  
