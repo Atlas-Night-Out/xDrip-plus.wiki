@@ -13,5 +13,10 @@
 
 [How to set up a follower (Utube)](https://youtu.be/vDsbIqIaJG8)<br>
 
-[TicWatch Pro 3 side load install - xdrip (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br>
+[TicWatch Pro 3 side load install - xdrip (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br><br>
+
+[How to Hard Restart - Dexcom G6 (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/How-to-Restart-a-Dexcom-G5-&-G6-Transmitter)<br><br>
+
+
+
 
