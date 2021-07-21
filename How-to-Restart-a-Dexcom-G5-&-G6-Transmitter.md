@@ -1,6 +1,7 @@
 
 
 You can hard reset a G6 if the serial number starts with 80 or 81. if the Firmware version is 1.6.5.25. After this point, there is no way to hard reset any other one of G6 transmitters. But Sensors you still can! <br> <br>
+1 [[/images/How to Restart a Dexcom  G6 Transmitter/Dexcom 81 transmitter_319x158.jpg]] 2 [[/images/How to Restart a Dexcom  G6 Transmitter/Dexcom 8G transmitter_319x144.jpg]] <br> <br>
 
 <a href="https://www.youtube.com/watch?v=Esb21F_AWns" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/How to Restart a Dexcom  G6 Transmitter/How to Restart a Dexcom G5 & G6 Transmitter_utube.jpg" title=" How to Restart a Dexcom G5 & G6 Transmitter (utube)"/>
@@ -15,7 +16,7 @@ The method is the same for G5 as it is for the G6 with transmitter types (80-81)
 
 2.  Also did it with a Bluetooth connection to the transmitter and make sure to stop Sensor!
 
-3. To Hard reset transmitter after pressing the top syringe icon and then then select the microphone symbol. Speak into the mic and say (Enable Engineering mode) and then say after pressing the mic again (Enable Engineering mode) and then say after pressing the mic again ( Hard Reset Transmitter) <br> <br>
+3. To Hard reset transmitter after pressing the top syringe icon and then then select the microphone symbol. Speak into the mic and say (Enable Engineering mode) and then say after pressing the  microphone again (Enable Engineering mode) and then say after pressing the mic again ( Hard Reset Transmitter) <br> <br>
 1 [[/images/How to Restart a Dexcom  G6 Transmitter/(syringe)  icon xdrip_250x309.jpg]] 2 [[/images/How to Restart a Dexcom  G6 Transmitter/microphone symbol_250x309..jpg]] <br> <br>
 
 4. You might get you have failed message in system status after this so I then did a restart collector and left it for another 15 to 20 mins!  
