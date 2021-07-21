@@ -9,7 +9,6 @@ How to Restart a Dexcom G5 & G6 Transmitter
 
 The method is the same for G5 as it is for the G6 with transmitter types (80-81) not for 8G typre on onwards
 
-0. 
  
 1.  Stop sensor 
 
