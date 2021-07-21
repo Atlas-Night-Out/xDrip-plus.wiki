@@ -10,9 +10,10 @@ You can hard reset a G6 if the serial number starts with 80 or 81. if the Firmwa
 The method is the same for G5 as it is for the G6 with transmitter types (80-81) not for 8G typre on onwards
 
  
-1.  Stop sensor 
+1.  Stop the sensor first <br>
+ 1 [[/images/How to Restart a Dexcom  G6 Transmitter/(syringe)  icon xdrip_319x490.jpg]]  <br> <br>
 
-2.  Did it with a Bluetooth connection to the transmitter and make sure to stop Sensor!
+2.  Also did it with a Bluetooth connection to the transmitter and make sure to stop Sensor!
 
 3. To Hard reset transmitter after pressing the top syringe icon and then the mic! Speak into the mic and say (Enable Engineering mode) and then say after pressing the mic again (Enable Engineering mode) and then say after pressing the mic again ( Hard Reset Transmitter)
 
