@@ -1,6 +1,6 @@
 ### How to Restart a Dexcom G5 & G6 Transmitter <br><br>
 
-You can hard reset a G6 if the serial number starts with 80 or serial number 81. if the Firmware version is 1.6.5.25. After this point, there is no way to hard reset any other one of G6 transmitters. But Sensors you still can!
+You can hard reset a G6 if the serial number starts with 80 or 81. if the Firmware version is 1.6.5.25. After this point, there is no way to hard reset any other one of G6 transmitters. But Sensors you still can!
 
 <a href="https://www.youtube.com/watch?v=Esb21F_AWns" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/How to Restart a Dexcom  G6 Transmitter/How to Restart a Dexcom G5 & G6 Transmitter_utube.jpg" title=" How to Restart a Dexcom G5 & G6 Transmitter (utube)"/>
