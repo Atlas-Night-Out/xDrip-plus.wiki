@@ -1,4 +1,4 @@
-How to Restart a Dexcom G5 & G6 Transmitter
+### How to Restart a Dexcom G5 & G6 Transmitter <br><br>
 
 
 
