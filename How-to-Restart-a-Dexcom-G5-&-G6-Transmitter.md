@@ -15,8 +15,8 @@ The method is the same for G5 as it is for the G6 with transmitter types (80-81)
 
 2.  Also did it with a Bluetooth connection to the transmitter and make sure to stop Sensor!
 
-3. To Hard reset transmitter after pressing the top syringe icon and then the mic! Speak into the mic and say (Enable Engineering mode) and then say after pressing the mic again (Enable Engineering mode) and then say after pressing the mic again ( Hard Reset Transmitter) <br> <br>
-1 [[/images/How to Restart a Dexcom  G6 Transmitter/(syringe)  icon xdrip_250x309.jpg]]  <br> <br>
+3. To Hard reset transmitter after pressing the top syringe icon and then then select the microphone symbol. Speak into the mic and say (Enable Engineering mode) and then say after pressing the mic again (Enable Engineering mode) and then say after pressing the mic again ( Hard Reset Transmitter) <br> <br>
+1 [[/images/How to Restart a Dexcom  G6 Transmitter/(syringe)  icon xdrip_250x309.jpg]] 2 [[/images/How to Restart a Dexcom  G6 Transmitter/microphone symbol_319x510..jpg]] <br> <br>
 
 4. You might get you have failed message in system status after this so I then did a restart collector and left it for another 15 to 20 mins!  
 
