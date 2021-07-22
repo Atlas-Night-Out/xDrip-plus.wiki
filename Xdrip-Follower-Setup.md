@@ -8,6 +8,10 @@
  
 ## First, we need to setup the Master mode<br><br>
 
+I'm using a Dexcom G6 with version xDrip-plus-20210702-c4d6843.apk <br><br>
+[[/images/xdrip_followers_setup/system status.jpg]]<br><br>
+
+
 in Sync Settings on your main phone<br><br>
 1. Go to settings <br>
 
