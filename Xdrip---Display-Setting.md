@@ -1,0 +1,1 @@
+These are what the colour lines do or mean on your main screen <br> <br>
