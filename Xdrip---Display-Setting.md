@@ -13,16 +13,16 @@ These are what the colour lines value meanings <br>
 
 
 1.	First, Go to settings <br>
-1 [[/images/Xdrip Display Setting/0_xdrip_hamburger_319x630.jpg]]  2 [[/images/Xdrip Display Setting/1_settings_319x630.jpg]]<br><br>  
+1 [[/images/Xdrip Display Setting/0_xdrip_hamburger_319x630.jpg]]   [[/images/Xdrip Display Setting/1_settings_319x630.jpg]]<br><br>  
 2.	then go to Xdrip display settings <br>
-3 [[/images/Xdrip Display Setting/2_Xdrip display settings_319x630.jpg]] <br>br>
+2 [[/images/Xdrip Display Setting/2_Xdrip display settings_319x630.jpg]] <br><br>
 
 3.	Now select xdrip colour settings <br>
-4  [[/images/Xdrip Display Setting/3_xdrip colour settings_319x630.jpg]]<br><br>
+3  [[/images/Xdrip Display Setting/3_xdrip colour settings_319x630.jpg]]<br><br>
 
 4.	This will now show you the Glucose values and lines <br>
-5  [[/images/Xdrip Display Setting/4_Glucose values and lines_319x630.jpg]]<br><br>
+4  [[/images/Xdrip Display Setting/4_Glucose values and lines_319x630.jpg]]<br><br>
  
 
 You can scroll down to see more values <br>
-6  [[/images/Xdrip Display Setting/5_full list of values_150x630.jpg]]<br><br>
+5  [[/images/Xdrip Display Setting/5_full list of values_364x2881.jpg]]<br><br>
