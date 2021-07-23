@@ -8,12 +8,11 @@ I'm in no way a competent medical professional (endocrinologist) to control your
 
 The instructions and guides here are based on my experience as a user, and someone who helps other users, of Dexcom G5 and G6 with xDrip. They are provided to help you use xDrip and others like Nightscout and Android APS
 
-I also run a new website that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more helpful tips and videos in the future.
+I also have a new website that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more helpful tips and videos in the future.
 
 
 
 [ Download (Xdrip) ](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Download-xDrip)<br>
-
 
 [ connection Problem fix (Github) ](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Connection-Problem-Fix)<br>
 
@@ -27,7 +26,10 @@ I also run a new website that you can visit at [The Diabeticway ](https://cyb-ne
 
 [TicWatch Pro 3 side load install - xdrip (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/TicWatch-Pro-3-side-load---xdrip)<br>
 
-[How to Hard Restart - Dexcom G6 (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/How-to-Restart-a-Dexcom-G5-&-G6-Transmitter)<br><br>
+[How to Hard Restart - Dexcom G6 (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/How-to-Restart-a-Dexcom-G5-&-G6-Transmitter)<br>
+
+[Xdrip - Display-Setting) - Line values (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip---Display-Setting) <br>
+
 
 
 
