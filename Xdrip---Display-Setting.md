@@ -1,4 +1,4 @@
-[[/images/Xdrip Display Setting/xdrip colour line meanings heading.jpg|xdrip]]<br><br>
+[[/images/Xdrip Display Setting/xdrip colour line meanings heading.jpg|xdrip]] <br><br>
 ## If you would like to follow these instructions with video then click image below <br><br>
 
 <a href="https://youtu.be/xj-V2eww4hc" target="_blank">
@@ -8,7 +8,7 @@
 
 
 
-##The following are what the colour lines value meanings are<br>
+## The following are what the colour lines value meanings are<br><br>
 
 
 
