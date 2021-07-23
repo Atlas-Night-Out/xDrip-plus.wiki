@@ -24,5 +24,5 @@ These are what the colour lines value meanings <br>
 4  [[/images/Xdrip Display Setting/4_Glucose values and lines_319x630.jpg]]<br><br>
  
 
-You can scroll down to see more values <br>
+5. You can scroll down to see more values <br>
 5  [[/images/Xdrip Display Setting/5_full list of values_319x1999.jpg]]<br><br>
