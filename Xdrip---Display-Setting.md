@@ -13,7 +13,7 @@ These are what the colour lines value meanings <br>
 
 
 1.	First, Go to settings 
- 
+ 1 [[/images/TicWatch Pro 3 side load - xdrip/1_icon_319x368.png]]  2 [[/images/TicWatch Pro 3 side load - xdrip/2_system319_368.png]]<br><br>  3 [[/images/TicWatch Pro 3 side load - xdrip/3_about_319_368.png]] 4  [[/images/TicWatch Pro 3 side load - xdrip/4_build number_319x368.png]]<br><br>
 2.	then go to Xdrip display settings
  
 
