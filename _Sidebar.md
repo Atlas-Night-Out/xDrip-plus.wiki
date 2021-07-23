@@ -17,6 +17,10 @@
 
 [How to Hard Restart - Dexcom G6 (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/How-to-Restart-a-Dexcom-G5-&-G6-Transmitter)<br><br>
 
+[Xdrip---Display-Setting) - Line values (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip---Display-Setting)<br><br>
+
+
+
 
 
 
