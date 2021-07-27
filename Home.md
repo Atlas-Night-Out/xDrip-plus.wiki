@@ -4,11 +4,11 @@
 
 This is not an alternative to xDrip+. I support xDrip+ (xDrip) and these videos and documents are here to help!
 
-I'm in no way a competent medical professional (endocrinologist) to control your diabetes at all. Neither xDrip nor this page provides that. There is no medical advice here. And that I only have been a Diabetic for over 50 years 
+I'm in no way a competent medical professional (endocrinologist) to control your diabetes at all. Neither xDrip nor this page provides that. There is no medical advice here. And that I only have been a Diabetic for over 50 years
 
 The instructions and guides here are based on my experience as a user, and someone who helps other users, of Dexcom G5 and G6 with xDrip. They are provided to help you use xDrip and others like Nightscout and Android APS
 
-I also have a new website that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more helpful tips and videos in the future.
+I also have a new website that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more helpful tips and videos in the future. I try to do my best in helping and that is all I can do! 
 
 
 
@@ -29,7 +29,3 @@ I also have a new website that you can visit at [The Diabeticway ](https://cyb-n
 [How to Hard Restart - Dexcom G6 (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/How-to-Restart-a-Dexcom-G5-&-G6-Transmitter)<br>
 
 [Xdrip - Display-Setting) - Line values (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip---Display-Setting) <br>
-
-
-
-
