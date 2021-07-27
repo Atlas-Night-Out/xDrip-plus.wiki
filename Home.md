@@ -9,7 +9,7 @@ I'm in no way a competent medical professional (endocrinologist) to control your
 The instructions and guides here are based on my experience as a user, and someone who helps other users, of Dexcom G5 and G6 with xDrip. They are provided to help you use xDrip and others like Nightscout and Android APS
 
 I also have a new website that you can visit at [The Diabeticway ](https://cyb-netics.com/) and I will try to add more helpful tips and videos in the future.
-
+t
 
 
 [ Download (Xdrip) ](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Download-xDrip)<br>
