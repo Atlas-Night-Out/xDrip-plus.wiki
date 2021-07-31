@@ -20,7 +20,7 @@ in Sync Settings on your main phone<br><br>
 [[/images/xdrip_followers_setup/sync settings_200x441.jpg]] <br> <br>
 <img src="https://media.giphy.com/media/C0fWUNMkIDjlliOHqA/giphy.gif" width="232" height="441" /><br>
 <br><br>
-
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 ## Now display the security key QR code and scan with our Followers handset<br><br>
 
 4. Go to show settings QR codes on main mobile<br><br>
