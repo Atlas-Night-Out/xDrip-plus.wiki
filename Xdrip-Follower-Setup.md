@@ -13,9 +13,9 @@ I'm using a Dexcom G6 with version xDrip-plus-20210702-c4d6843.apk <br><br>
 
 
 in Sync Settings on your main phone<br><br>
-1. Go to settings <br>
+1. Go to settings        2. then xdrip+ sync settings<br>
 
-[[/images/xdrip_followers_setup/hanberger setting_200x396.jpg]] 2. then xdrip+ sync settings [[/images/xdrip_followers_setup/xdrip+ sync settings_200x400.jpg]]<br><br>
+[[/images/xdrip_followers_setup/hanberger setting_200x396.jpg]]  [[/images/xdrip_followers_setup/xdrip+ sync settings_200x400.jpg]]<br><br>
 3. These are the Settings to select.<br><br>
 [[/images/xdrip_followers_setup/sync settings_200x441.jpg]]<br><br>
 
