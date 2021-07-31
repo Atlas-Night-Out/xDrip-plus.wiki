@@ -51,3 +51,12 @@ files images located at
 C:\Users\lanca\StudioProjects\xDrip-plus.wiki\images\xdrip_followers_setup
 
 -->
+
+
+
+ <!--
+
+files images located at
+C:\Users\lanca\StudioProjects\xDrip-plus.wiki\images\xdrip_followers_setup
+
+-->
