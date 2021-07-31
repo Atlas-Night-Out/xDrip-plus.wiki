@@ -1,7 +1,7 @@
 ### Welcome to the Cyb-Netic xDrip-plus wiki!<br><br>
 
 [[/images/Home_page/Home_Github_xdrip20210625_300x256.jpg|xdrip]]<p align="center">
-<img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" /><br>
+<br>
 </p><br><br>
 
 This is not an alternative to xDrip+. I support xDrip+ (xDrip) and these videos and documents are here to help!
@@ -30,4 +30,6 @@ I also have a new website that you can visit at [The Diabeticway ](https://cyb-n
 
 [How to Hard Restart - Dexcom G6 (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/How-to-Restart-a-Dexcom-G5-&-G6-Transmitter)<br>
 
-[Xdrip - Display-Setting) - Line values (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip---Display-Setting) <br>
+[Xdrip - Display-Setting) - Line values (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip---Display-Setting) <br> <br> <br>
+
+<img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" />
