@@ -18,7 +18,7 @@ in Sync Settings on your main phone<br><br>
 1 [[/images/xdrip_followers_setup/hanberger setting_200x396.jpg]] 2 [[/images/xdrip_followers_setup/xdrip+ sync settings_200x400.jpg]]<br><br>
 3. These are the Settings to select.<br><br>
 [[/images/xdrip_followers_setup/sync settings_200x441.jpg]] <br> <br>
-<img src="https://media.giphy.com/media/p8sujCxBQzJsblqZNV/giphy.gif" width="338" height="640" /><br>
+<img src="https://media.giphy.com/media/7hTmeOvlUb8aFrYsDz/giphy.gif" width="338" height="640" /><br>
 <br><br>
 
 ## Now display the security key QR code and scan with our Followers handset<br><br>
