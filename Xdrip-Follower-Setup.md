@@ -21,7 +21,7 @@ in Sync Settings on your main phone<br><br>
 <img src="https://media.giphy.com/media/C0fWUNMkIDjlliOHqA/giphy.gif" width="232" height="441" /><br>
 <br><br>
 ![Alt Text](https://media.giphy.com/media/C0fWUNMkIDjlliOHqA/giphy.gif)
-<iframe src="https://giphy.com/embed/C0fWUNMkIDjlliOHqA" width="253" height="480" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/C0fWUNMkIDjlliOHqA">via GIPHY</a></p>
+
 ## Now display the security key QR code and scan with our Followers handset<br><br>
 
 4. Go to show settings QR codes on main mobile<br><br>
