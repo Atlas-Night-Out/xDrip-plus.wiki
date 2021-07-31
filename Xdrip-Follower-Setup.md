@@ -5,7 +5,7 @@
 <a href="https://www.youtube.com/watch?v=ROqnmkplzPs" target="_blank">
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_followers_setup/utube video image_866x330.jpg" title="Xdrip Follower Setup utube video"/>
  </a><br><br>
- 
+
 ## First, we need to setup the Master mode<br><br>
 
 I'm using a Dexcom G6 with version xDrip-plus-20210702-c4d6843.apk <br><br>
@@ -41,10 +41,10 @@ and then select xdrip+ sync follower<br><br>
 
 9. and scan the other mobile bar code, with it<br><br>
 [[/images/xdrip_followers_setup/bar code_200x415.jpg]]<br><br>
-### If you need to set up multiple xdrip Followers then see my other setup on how to do this. I will add a link when I have done it! 
+### If you need to set up multiple xdrip Followers then see my other setup on how to do this. I will add a link when I have done it!
 
 
- <!-- 
+ <!--
 
 files images located at
 C:\Users\lanca\StudioProjects\xDrip-plus.wiki\images\xdrip_followers_setup
