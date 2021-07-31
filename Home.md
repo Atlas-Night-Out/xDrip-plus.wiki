@@ -1,6 +1,8 @@
 ### Welcome to the Cyb-Netic xDrip-plus wiki!<br><br>
 
-[[/images/Home_page/Home_Github_xdrip20210625_300x256.jpg|xdrip]]<br><br>
+[[/images/Home_page/Home_Github_xdrip20210625_300x256.jpg|xdrip]]<<p align="center">
+<img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" /><br>
+</p>br><br>
 
 This is not an alternative to xDrip+. I support xDrip+ (xDrip) and these videos and documents are here to help!
 
