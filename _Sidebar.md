@@ -18,7 +18,7 @@
 
 [Xdrip - Display-Setting) - Line values (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip---Display-Setting) <br>
 
-[Xdrip - Display-Setting) - Line values (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Note-10--Debug-Settings) <br>
+[Xdrip - Note 10 Debug Settings) - Fix (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Note-10--Debug-Settings) <br>
 
 
 
