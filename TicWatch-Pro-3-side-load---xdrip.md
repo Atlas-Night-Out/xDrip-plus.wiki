@@ -33,7 +33,8 @@ TicWatch Pro 3 side load - xdrip
     If you do not have xdrip already install miss this part! <br> <br>
 8.  You should now have an updated version of xdrip on your watch.<br> <br>
 1 [[/images/TicWatch Pro 3 side load - xdrip/xdrip_face_watch_20210715_319x368.jpg]]<br> <br>
-9.	(5:14) Huawei Quick Install reminder (see video)
+9.	(5:14) Huawei Quick Install reminder (see video above!)<br> <br>
+
 
  
 
