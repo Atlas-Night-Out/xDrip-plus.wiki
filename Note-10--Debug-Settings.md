@@ -1,4 +1,4 @@
-This was a very hard one to figure out why xdrip would not show my readings and did not work on my Samsung Note 10+ for over 2 months!  not worked fine with Samsung Note 8
+This was a very hard one to figure out why xdrip would not show my readings and did not work on my Samsung Note 10+ for over 2 months!  but worked fine with a Samsung Note 8
 to get a Dexcom 8S transmitter 
 working so after a long process I managed to figure out the correct setting to use and to document it for other people to know,
 and a big thank you to goes to Richard Would, on is  Galaxy S20 5G version of  Android 11 debug setting on a Dexcom  SN: 8P so I tried these
