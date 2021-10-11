@@ -6,7 +6,7 @@
   <img width="auto" height="auto" border="0" align="center"  src="./images/xdrip_connection_Problem_fix/xdrip connection problem fix utube.jpg" title="xdrip connection problem fix (utube)"/>
  </a><br><br>
  
-
+David
 
 1. Make sure you are up to date on xdrip. You can do this by ** Following the links below ** (Time: 0:43) <br>
    To Download the latest version of Xdrip from a Pc <a href=" https://github.com/NightscoutFoundation/xDrip/releases " target="_blank" title="Download Xdrip from a PC">Click Here</a> or go to https://github.com/NightscoutFoundation/xDrip/releases  <br><br>
