@@ -23,7 +23,7 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
    [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG_Mum_Dad.jpg]]  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S861C.jpg]] <br>
 
  ## System Status<br>
- xdrip Version Used on a Android 11 Mobile  <br>
+ xdrip Version Used on a Android 11 Mobile  - Download <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download xdrip">Here!</a><br>
  
  1  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/System Status 2021.07.02_332x663.jpg]]<br><br>
  
