@@ -7,5 +7,5 @@ Settings -> G5/G6 Debug Settings -> Preemptive restarts
 
 In my case, I was able to keep them on see below:
 
-[[/images/Xdrip_Note 10_Debug_Settings)_Fix/Preemptive Restarts_settings_1080x2157.jpg]]<br><br>
+[[/images/Xdrip_Note 10_Debug_Settings)_Fix/Preemptive Restarts_settings_860x1718.jpg]]<br><br>
 
