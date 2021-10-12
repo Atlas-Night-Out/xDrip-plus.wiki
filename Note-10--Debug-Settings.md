@@ -28,10 +28,10 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  1  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/System Status 2021.07.02_332x663.jpg]]<br><br>
  
  ## G5/G6 Debug Settings<br>
- Go to your Debug Settings to make changes too:<br>
+ Go to your Debug Settings to make changes:<br>
  
  1  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/hanberger setting2_315x615.jpg]]  2 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/1_settings_319x630.jpg]]<br><br>  3 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Debug_G5_G6_settings_315x629.jpg]]<br><br>
- Make Changes Here:
+ Make Changes Here:<br>
  4  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/note10+_debug_settings_460x1447.jpg]]<br><br>
  
  
