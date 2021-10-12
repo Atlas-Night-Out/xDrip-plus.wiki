@@ -14,7 +14,7 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  So I will post below my debug setting for you all and also the version of xdrip that you will need to upgrade too for this process to work! <br>
  
  I also had to update to the lastest version but found issues at the time that also did not work so I went down a few versons to see which would get it to work<br>
- you might also have to do the same things, but I would update to the lastest version first! In my case I used xdrip Version 2021.07.02 if you need to updat 
+ you might also have to do the same things, but I would update to the lastest version first! In my case I used xdrip Version 2021.07.02 if you need to update 
  then see   <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download xdrip">Here!</a><br><br>
  
 ## Serial Numbers Used<br>
@@ -41,7 +41,14 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  
  1  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/hanberger setting2_315x615.jpg]]  2 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/1_settings_319x630.jpg]]<br><br>  3 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Debug_G5_G6_settings_315x629.jpg]] 4 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Preemptive Restarts_315x614.jpg]]<br><br>
  
- [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Preemptive Restarts_settings_316x629.jpg]]
+ [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Preemptive Restarts_settings_316x629.jpg]]<br><br>
+ 
+## Less common settings<br>
+ 
+ Hanberger > Settings > Less common settings > Other misc options<br><br>
+ 
+  1  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/hanberger setting2_315x615.jpg]]  2 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/1_settings_319x630.jpg]]<br><br>  3 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/less_common_settings_315x629.jpg]]<br>
+  4  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Other misc options_324x921.jpg]]<br><br>
  
  
 
