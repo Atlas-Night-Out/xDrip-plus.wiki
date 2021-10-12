@@ -17,7 +17,8 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  you might also have to do the same things, but I would update to the lastest version first! In my case I used xdrip Version 2021.07.02 if you need to updat 
  then see   <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download xdrip">Here!</a><br><br>
  
-
+## Serial Numbers Used<br>
+[[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG.jpg]] 
 
  ## System Status
  1  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/System Status 2021.07.02_332x663.jpg]]<br><br>
@@ -48,6 +49,8 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
    files images located at
   C:\Users\lanca\StudioProjects\xDrip-plus.wiki\images
    
+   make smaller image!
+   [[/images/How to Restart a Dexcom  G6 Transmitter/Dexcom 81 transmitter_319x158.jpg]] 
    
    -->
  
