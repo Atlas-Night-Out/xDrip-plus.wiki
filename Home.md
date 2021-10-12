@@ -31,5 +31,7 @@ I also have a new website that you can visit at [The Diabeticway ](https://cyb-n
 
 [Xdrip - Display-Setting) - Line values (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Xdrip---Display-Setting) <br> <br> <br>
 
+[Xdrip - Note 10 Debug Settings) - Fix (Github)](https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Note-10--Debug-Settings) <br>
+
 <p align="center">
 <img src="https://media.giphy.com/media/S2g8fOg4oFYyWg4STt/giphy.gif" width="200" height="180" /></p>
