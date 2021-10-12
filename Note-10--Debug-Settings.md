@@ -20,7 +20,7 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
 ## Serial Numbers Used<br>
 
 
-   [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG_Mum_Dad.jpg]]  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S861C.jpg]] 
+   [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG_Mum_Dad.jpg]]  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S861C.jpg]] <br>
 xdrip Version Used on a Android 11 Mobile  <br>
  ## System Status
  
