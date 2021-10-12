@@ -37,7 +37,7 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  
  ##  Preemptive Restarts<br><br>
  
- Settings -> G5/G6 Debug Settings -> Preemptive Restarts<br>
+ Hanberger > Settings > G5/G6 Debug Settings > Preemptive Restarts<br>
  
  1  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/hanberger setting2_315x615.jpg]]  2 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/1_settings_319x630.jpg]]<br><br>  3 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Debug_G5_G6_settings_315x629.jpg]] 4 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Preemptive Restarts_315x614.jpg]]<br><br>
  
