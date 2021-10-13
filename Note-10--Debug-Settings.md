@@ -50,7 +50,7 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  
   1  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/hanberger setting2_315x615.jpg]]  2 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/1_settings_319x630.jpg]]<br><br>  3 [[/images/Xdrip_Note 10_Debug_Settings)_Fix/less_common_settings_315x629.jpg]] <br><br>
    
-  4   [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Other misc options_324x921.jpg]] Enable Samsung workarounds even if your phone is not Samsung<br><br><br>
+  4   [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Other misc options_324x921.jpg]]<br> Enable Samsung workarounds even if your phone is not Samsung<br><br><br>
  
  
 
