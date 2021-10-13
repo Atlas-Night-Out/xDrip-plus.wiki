@@ -44,7 +44,8 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Preemptive Restarts_settings_316x629.jpg]]<br><br>
  
 ## Less common settings<br>
- 
+
+ <a href=" https://github.com/Atlas-Night-Out/xDrip-plus/wiki/Other-misc-option" target="_blank" title="Other misc opptions"> Hanberger > Settings > Less Common  Settings > Other misc options</a><br><br><br>
  Hanberger > Settings > Less common settings > Other misc options<br><br>
  Enable Samsung workarounds even if your phone is not Samsung<br>
  
@@ -54,7 +55,7 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  
  
 
- 
+
  
  
  
