@@ -54,7 +54,7 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
   4   [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Other misc options_324x921.jpg]]<br> Enable Samsung workarounds even if your phone is not Samsung<br><br><br>
  
  
-
+![](https://github.com/Atlas-Night-Out/xDrip-plus/blob/master/wiki_images/Xdrip_Note%2010_Debug_Settings)_Fix/1_settings_319x630.jpg)
 
  
  
