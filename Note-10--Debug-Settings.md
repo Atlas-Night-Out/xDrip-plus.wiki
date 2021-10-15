@@ -14,13 +14,13 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  So I will post below my debug setting for you all and also the version of xdrip that you will need to upgrade too for this process to work! <br>
  
  I also had to update to the lastest version but found issues at the time that also did not work so I went down a few versons to see which would get it to work<br>
- you might also have to do the same things, but I would update to the lastest version first! In my case I used xdrip Version 2021.07.02 if you need to update 
+ you might also have to do the same things, but I would update to the latest version first! In my case I used xdrip Version 2021.07.02 if you need to update 
  then see   <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download xdrip">Here!</a><br><br>
  
 ## Serial Numbers Used<br>
 
 ![](https://github.com/Atlas-Night-Out/xDrip-plus/blob/master/wiki_images/Xdrip_Note%2010_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG.jpg)
-   [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG_Mum_Dad.jpg]]  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S861C.jpg]] <br>
+    [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S861C.jpg]] <br>
 
  ## System Status<br>
  xdrip Version Used on a Android 11 Mobile  - Download <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download xdrip">Here!</a><br>
