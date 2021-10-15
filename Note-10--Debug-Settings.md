@@ -20,7 +20,7 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
 ## Serial Numbers Used<br>
 
 ![](https://github.com/Atlas-Night-Out/xDrip-plus/blob/master/wiki_images/Xdrip_Note%2010_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG.jpg)
-   [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG_Mum_Dad.jpg]]  [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S861C.jpg]] <br>
+   [[/images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S6NJG_Mum_Dad.jpg]]  [[./images/Xdrip_Note 10_Debug_Settings)_Fix/Dexcom_Serial_8S861C.jpg]] <br>
 
  ## System Status<br>
  xdrip Version Used on a Android 11 Mobile  - Download <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download xdrip">Here!</a><br>
