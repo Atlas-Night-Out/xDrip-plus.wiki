@@ -1,5 +1,5 @@
 These are the recommended G6 settings from 12 Oct 2021 release of xDrip or later. <br>
-![](https://github.com/Atlas-Night-Out/xDrip-plus/blob/master/wiki_images/first%20%20Donuts%20ever%20made%2012%20Oct%202021.jpg)
+
 
 This was a very hard one to figure out why xdrip would not show me my readings and it did not work on my Samsung Note 10+ for over 2 months! <br> I had to resort
  back to my old 80 Transmitter but the newer serials worked fine with a Samsung Note 8 <br>
