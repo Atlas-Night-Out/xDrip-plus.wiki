@@ -1,10 +1,10 @@
 These are the recommended G6 settings from 12 Oct 2021 release of xDrip or later. <br>
-![](https://github.com/Atlas-Night-Out/xDrip-plus/blob/master/wiki_images/Debug_G5_G6_settings_315x629.jpg)
+
 
 This was a very hard one to figure out why xdrip would not show me my readings and it did not work on my Samsung Note 10+ for over 2 months! <br> I had to resort
  back to my old 80 Transmitter but the newer serials worked fine with a Samsung Note 8 <br>
-But to get a Dexcom 8S transmitter working  I managed to figure out the corrects setting to use.<br><br>
-A big thank you goes to Richard Would, on is fix Galaxy S20 5G version of  Android 11 debug settings 
+But to get a Dexcom 8S transmitter working  I managed to figure out the correct setting to use.<br><br>
+A big thank you goes to Richard Would, on fixes Galaxy S20 5G version of  Android 11 debug settings 
 on a Dexcom  SN: 8P <br> so I tried these settings on a Samsung Note 10+ on a Android 11 with a Dexcom Transmitter SN:8S which fix my two month 
 transmitter issues and finely worked for me<br>
 
