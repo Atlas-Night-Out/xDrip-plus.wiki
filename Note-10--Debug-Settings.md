@@ -18,8 +18,8 @@ but if these setting don't work for you maybe try Navid setting as well. each mo
  then see   <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download xdrip">Here!</a><br><br>
  
 ## Serial Numbers Used<br>
-<img src="Dexcom_Serial_8S6NJG.jpg" width="200" height="100">
-![](https://github.com/Atlas-Night-Out/xDrip-plus/blob/master/wiki_images/Dexcom_Serial_8S6NJG.jpg)
+
+![](https://github.com/Atlas-Night-Out/xDrip-plus/blob/master/wiki_images/Dexcom_Serial_8S6NJG_350x111.jpg)
 
  ## System Status<br>
  xdrip Version Used on a Android 11 Mobile  - Download <a href="https://github.com/NightscoutFoundation/xDrip/releases" target="_blank" title="Download xdrip">Here!</a><br>
