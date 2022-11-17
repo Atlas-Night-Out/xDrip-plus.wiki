@@ -4,6 +4,8 @@ To Download latest version of Xdrip on a Pc , <a href="https://github.com/Nights
  Download the latest version of Xdrip <a href="https://jamorham.github.io/#xdrip-plus" target="_blank" title="Mobile xdrip latest version">from Here</a> 
 No need to uninstall first. 
 
+For more information on xdrip+ please visit <a href="https://atlas-night-out.github.io/my-project/user-guide/xdrip/xdrip%20-%20Download/" target="_blank" title="PC xdrip latest version">Xdrip+ Nightscout Android APS Readmedocs</a>
+
 
 
 
